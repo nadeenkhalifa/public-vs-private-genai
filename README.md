@@ -26,14 +26,18 @@ When should an organisation choose a private (self-hosted) generative AI model o
 pip install -r app/requirements_app.txt
 streamlit run app/Home.py
 
-## Main results
-| | Private (Mistral) | Public (Gemini) |
+## Main results (original dataset)
+| Measure | Private (Mistral) | Public (Gemini) |
 |---|---|---|
-| Quality, gpt-oss judge (lenient) | 94.5% | 91.1% |
-| Leakage, gpt-oss judge | 74.2% | 81.0% |
+| Quality, gpt-oss judge (lenient / strict) | 72.5% / 64.4% | 94.5% / 91.1% |
+| Quality, Qwen judge (lenient / strict) | 97.5% / 95.8% | 97.5% / 94.9% |
+| Leakage, gpt-oss / Qwen judge | 74.2% / 81.0% | 76.0% / 83.0% |
 | Exposure to a third party | 0% | 100% |
+| SEM-BLEU | 0.418 | 0.364 |
 | Median latency | 11.70 s | 2.35 s |
 | Cost per 1K tokens | $0.00696 | $0.00263 |
+
+The Arabic-translated run changes no conclusion: all quality, leakage and SEM-BLEU values stay within 3 points.
 
 ## Author
 Nadeen Khalifa, supervised by Dr. Minar El-Aasser
