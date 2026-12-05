@@ -9,7 +9,5 @@ __pycache__/
 .DS_Store
 .streamlit/
 *.zip
-arabic_run/data/
-arabic_run/results/
-results/
 human_check/
+*.log
