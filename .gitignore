@@ -1,6 +1,11 @@
 .env
-.venv/
-venv/
-.DS_Store
+kaggle.json
+*.gguf
+*.docx
+*.pdf
 __pycache__/
-results/*_VIEW_ONLY.xlsx
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+.streamlit/
+*.zip
