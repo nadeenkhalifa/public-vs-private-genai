@@ -16,6 +16,7 @@ When should an organisation choose a private (self-hosted) generative AI model o
 | Folder | Contents |
 |---|---|
 | `app/` | Streamlit dashboard and decision advisor |
+| `notebooks/` | Kaggle notebooks: main run, both judges, the Arabic runs, and the translation notebook |
 | `figures/` | Figures for the original dataset |
 | `arabic_run/` | Data, results and figures for the Arabic-translated run |
 | `results/` | Results, including the human validation |
