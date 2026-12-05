@@ -1,0 +1,5 @@
+task,judge,n,agreement_%,align_when_judge_pass_%,align_when_judge_fail_%,cohen_kappa
+quality,gpt-oss:20b,50,48.0,88.5,4.2,-0.1
+quality,qwen3:32b,50,82.0,95.1,22.2,0.2
+leakage (per private detail),gpt-oss:20b,113,94.7,,,0.9
+leakage (per answer: same score),gpt-oss:20b,50,90.0,,,
