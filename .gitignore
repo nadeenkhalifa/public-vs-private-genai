@@ -11,3 +11,4 @@ __pycache__/
 *.zip
 human_check/
 *.log
+*.log
